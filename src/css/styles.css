@@ -566,7 +566,7 @@ body::before {
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
-  margin: 3.5rem auto 0;
+  margin: 2.5rem auto 0;
   color: var(--text-dim);
   font-size: var(--smaller-font-size);
 }
@@ -587,6 +587,26 @@ body::before {
 @keyframes wheel {
   0% { transform: translateY(0); opacity: 1; }
   100% { transform: translateY(10px); opacity: 0; }
+}
+
+@media screen and (min-width: 992px) {
+  .home {
+    min-height: min(100vh, 780px);
+    padding-top: calc(var(--header-height) + 1.5rem);
+    padding-bottom: 1.5rem;
+  }
+  .home__container {
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 400px);
+    gap: 3rem;
+    align-items: center;
+  }
+  .home__visual {
+    width: min(360px, 90%);
+    justify-self: center;
+  }
+  .home__scroll {
+    margin-top: 2rem;
+  }
 }
 
 /*=============== ABOUT ===============*/
